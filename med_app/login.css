@@ -1,0 +1,111 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fonte arredondada */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Fundo geral */
+body {
+    background-color: #FF914D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', Arial, sans-serif;
+    position: relative;
+}
+
+/* Logo */
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+/* Container do formulário */
+.login-container {
+    background-color: #F5E6D3; /* bege leve */
+    padding: 35px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.6s ease;
+}
+
+.animate-login {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Título */
+.form-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #FF914D;
+}
+
+/* Inputs e select */
+.login-container .form-control,
+.login-container .form-select {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+/* Foco nos campos */
+.login-container .form-control:focus,
+.login-container .form-select:focus {
+    outline: none;
+    border-color: #FF914D;
+    box-shadow: 0 0 8px rgba(255,145,77,0.4);
+}
+
+/* Botão de login */
+.btn-login {
+    width: 100%;
+    background-color: #FF914D;
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #e67a3c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* Mensagem de erro elegante */
+#error-msg {
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 25px 20px;
+        max-width: 90%;
+    }
+    .logo { font-size: 2rem; top: 15px; left: 15px; }
+    .form-title { font-size: 1.5rem; }
+}
