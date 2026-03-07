@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KER - Controle de Medicamentos</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 style="color: #006d3f">Ker</h1>
+
+<!-- LOGIN / REGISTRO COM CARROSSEL -->
+<div class="container mt-5" id="auth-container">
+  <div class="card p-4 shadow-sm mx-auto auth-card" style="max-width:400px">
+
+    <!-- CARROSSEL -->
+    <div id="loginCarousel" class="carousel slide mb-3" data-bs-ride="carousel">
+      <div class="carousel-inner rounded">
+        <div class="carousel-item active">
+          <img src="img/2147983066.jpg" class="d-block w-100" alt="Slide 1">
+        </div>
+        <div class="carousel-item">
+          <img src="img/129536.jpg" class="d-block w-100" alt="Slide 2">
+        </div>
+        <div class="carousel-item">
+          <img src="img/4384.jpg" class="d-block w-100" alt="Slide 3">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#loginCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#loginCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Próximo</span>
+      </button>
+    </div>
+
+    <!-- LOGIN / REGISTRO -->
+    <h3 class="text-success mb-3 text-center">Login / Cadrastre-se</h3>
+    <input type="text" id="username" class="form-control mb-2" placeholder="Usuário">
+    <input type="password" id="password" class="form-control mb-2" placeholder="Senha">
+    <button id="login-btn" class="btn btn-success w-100 mb-2">Login</button>
+    <button id="register-btn" class="btn btn-outline-success w-100">Cadastrar</button>
+    <div id="auth-msg" class="text-center mt-2 text-danger"></div>
+  </div>
+</div>
+
+<!-- SISTEMA -->
+<div class="container mt-4" id="system-container" style="display:none">
+  <div class="text-end mb-3">
+    <button class="btn btn-outline-danger" onclick="logout()">Sair</button>
+  </div>
+
+  <h2 class="text-success text-center mb-4">Sistema KER</h2>
+
+  <!-- Seleção de paciente -->
+  <div class="mb-3">
+    <label>Escolha o paciente:</label>
+    <select id="user-select" class="form-select"></select>
+    <button class="btn btn-success mt-2" onclick="addPatient()">Adicionar paciente</button>
+  </div>
+
+  <!-- PACIENTE -->
+  <section id="paciente-section" class="mb-5">
+    <div class="card p-3 mb-4 shadow-sm section-card">
+      <h3 class="text-success">Medicamentos</h3>
+      <form id="med-form" class="mb-3">
+        <input type="text" placeholder="Nome do medicamento" required class="form-control mb-2">
+        <input type="time" required class="form-control mb-2">
+        <button class="btn btn-success w-100">Adicionar Medicamento</button>
+      </form>
+      <ul id="med-list" class="list-group mb-4"></ul>
+    </div>
+
+    <div class="card p-3 mb-4 shadow-sm section-card">
+      <h3 class="text-success">Humor</h3>
+      <form id="mood-form" class="mb-3">
+        <input type="number" min="1" max="5" placeholder="Humor 1-5" required class="form-control mb-2">
+        <input type="text" placeholder="Observações" class="form-control mb-2">
+        <button class="btn btn-outline-success w-100">Registrar Humor</button>
+      </form>
+      <ul id="mood-list" class="list-group"></ul>
+    </div>
+
+    <div class="card p-3 shadow-sm section-card">
+      <h4 class="text-success">Gráfico de Humor</h4>
+      <canvas id="moodChart"></canvas>
+    </div>
+  </section>
+</div>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<footer class="footer mt-5 text-center py-3 bg-success bg-opacity-10">
+  <p>© 2026 KER - Sistema de controle de medicamentos</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #d9f0e1; /* verde claro */
+}
+
+.auth-card {
+  background-color: #ffffff; /* branco */
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.carousel-inner img {
+  border-radius: 10px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.section-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+}
+
+input.form-control, select.form-select {
+  border-radius: 10px;
+}
+
+button.btn {
+  border-radius: 10px;
+}
+
+h2, h3, h4 {
+  font-weight: 600;
+}
+
+footer {
+  color: #006d3f;
+}
+
+.btn-success {
+  background-color: #4caf7f;
+  border-color: #4caf7f;
+}
+
+.btn-success:hover {
+  background-color: #3b8b63;
+  border-color: #3b8b63;
+}
+
+.btn-outline-success {
+  color: #4caf7f;
+  border-color: #4caf7f;
+}
+
+.btn-outline-success:hover {
+  background-color: #4caf7f;
+  color: white;
+}
+
+.btn-outline-danger {
+  color: #d9534f;
+  border-color: #d9534f;
+}
+
+.btn-outline-danger:hover {
+  background-color: #d9534f;
+  color: white;
+}
